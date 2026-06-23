@@ -1,5 +1,7 @@
 :root {
-  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+  --font-display: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  --font-text: "SF Pro Text", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  font-family: var(--font-text);
   color: #101010;
   background: #fff;
   font-synthesis: none;
@@ -25,6 +27,9 @@ body {
   margin: 0;
   min-width: 320px;
   background: #fff;
+  font-family: var(--font-text);
+  font-weight: 400;
+  letter-spacing: -0.011em;
 }
 
 body.menu-open {
@@ -93,14 +98,16 @@ img {
 }
 
 .brand-cbr {
+  font-family: var(--font-display);
   font-size: 22px;
-  font-weight: 750;
+  font-weight: 800;
   letter-spacing: -0.05em;
 }
 
 .brand-studios {
+  font-family: var(--font-text);
   font-size: 10px;
-  font-weight: 650;
+  font-weight: 600;
   letter-spacing: 0.35em;
 }
 
@@ -114,6 +121,8 @@ img {
 .desktop-nav a,
 .footer-links button,
 .footer-links a {
+  font-family: var(--font-text);
+  font-weight: 400;
   padding: 6px 0;
   border: 0;
   background: transparent;
@@ -132,6 +141,7 @@ img {
 }
 
 .button {
+  font-family: var(--font-text);
   min-height: 48px;
   display: inline-flex;
   align-items: center;
@@ -168,6 +178,7 @@ img {
 }
 
 .text-link {
+  font-family: var(--font-text);
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -200,6 +211,7 @@ img {
 }
 
 .eyebrow {
+  font-family: var(--font-text);
   margin: 0 0 18px;
   color: var(--blue);
   font-size: 12px;
@@ -212,6 +224,7 @@ img {
 .page-hero h1,
 .request-intro h1,
 .form-success h1 {
+  font-family: var(--font-display);
   margin: 0;
   font-size: clamp(64px, 6.3vw, 90px);
   font-weight: 700;
@@ -220,6 +233,8 @@ img {
 }
 
 .hero-lede {
+  font-family: var(--font-text);
+  font-weight: 400;
   max-width: 500px;
   margin: 34px 0 0;
   color: var(--muted);
@@ -283,8 +298,10 @@ img {
 .work-heading h2,
 .cta h2,
 .project-feature-copy h2 {
+  font-family: var(--font-display);
   margin: 0;
   font-size: clamp(38px, 4vw, 58px);
+  font-weight: 650;
   line-height: 1.04;
   letter-spacing: -0.045em;
 }
@@ -320,8 +337,10 @@ img {
 }
 
 .service-item h3 {
+  font-family: var(--font-display);
   margin: 0 0 18px;
   font-size: 20px;
+  font-weight: 600;
   letter-spacing: -0.025em;
 }
 
@@ -385,8 +404,10 @@ img {
 }
 
 .project-copy h3 {
+  font-family: var(--font-display);
   margin: 0 0 12px;
   font-size: 23px;
+  font-weight: 600;
   letter-spacing: -0.03em;
 }
 
@@ -459,6 +480,7 @@ img {
 }
 
 .project-number {
+  font-family: var(--font-text);
   display: block;
   margin-bottom: 46px;
   color: #a2a2a8;
@@ -543,6 +565,7 @@ img {
 }
 
 .request-form label {
+  font-family: var(--font-text);
   display: grid;
   gap: 10px;
   color: #27272a;
@@ -560,6 +583,7 @@ img {
 .request-form input,
 .request-form select,
 .request-form textarea {
+  font-family: var(--font-text);
   width: 100%;
   border: 1px solid #d3d3d7;
   border-radius: 12px;

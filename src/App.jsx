@@ -353,16 +353,6 @@ function RequestPage() {
             required
           />
         </label>
-        <label>
-          Approximate budget
-          <select name="budget" defaultValue="">
-            <option value="">Prefer not to say</option>
-            <option>Under $10,000</option>
-            <option>$10,000–$25,000</option>
-            <option>$25,000–$50,000</option>
-            <option>$50,000+</option>
-          </select>
-        </label>
         <button className="button form-submit" type="submit">
           Send request <ArrowRight weight="bold" />
         </button>
